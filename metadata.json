@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Tech Solutions",
+  "description": "Refurbished laptops and repair services website for Bharat Tech Solutions with WhatsApp ordering and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
