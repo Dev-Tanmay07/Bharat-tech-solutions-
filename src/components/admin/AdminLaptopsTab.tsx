@@ -3,6 +3,7 @@ import { Archive, Edit3, Eye, EyeOff, Plus, RotateCcw, Trash2, Upload, X } from 
 import type { Brand, Category, ConditionGrade, LaptopProduct, StockStatus } from '../../types/domain';
 import { formatINR } from '../../utils/catalog';
 import { useStore } from '../../context/StoreContext';
+import { storeImages } from '../../utils/assets';
 
 interface AdminLaptopsTabProps {
   laptops: LaptopProduct[];
@@ -40,7 +41,7 @@ const EMPTY_FORM = {
   is_latest: true,
   is_published: true,
   is_archived: false,
-  image_urls: ['/src/assets/images/laptop_business_pro_1794677096297.jpg'],
+  image_urls: [storeImages.laptop],
 };
 
 export function AdminLaptopsTab({ laptops, brands, categories, onRefresh }: AdminLaptopsTabProps) {
@@ -258,7 +259,7 @@ export function AdminLaptopsTab({ laptops, brands, categories, onRefresh }: Admi
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-3">
                       <img
-                        src={l.images[0]?.url || '/src/assets/images/laptop_business_pro_1794677096297.jpg'}
+                        src={l.images[0]?.url || storeImages.laptop}
                         alt={l.name}
                         className="h-10 w-14 rounded object-cover border border-[#E5E5E5]"
                       />

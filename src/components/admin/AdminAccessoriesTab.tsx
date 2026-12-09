@@ -3,6 +3,7 @@ import { Archive, Edit3, Eye, EyeOff, Plus, RotateCcw, Trash2, Upload, X } from 
 import type { AccessoryProduct, Category, StockStatus } from '../../types/domain';
 import { formatINR } from '../../utils/catalog';
 import { useStore } from '../../context/StoreContext';
+import { storeImages } from '../../utils/assets';
 
 interface AdminAccessoriesTabProps {
   accessories: AccessoryProduct[];
@@ -35,7 +36,7 @@ export function AdminAccessoriesTab({ accessories, categories, onRefresh }: Admi
     specsText: 'Warranty: 6 Months\nCompatibility: Universal USB-C',
     is_published: true,
     is_archived: false,
-    image_urls: ['/src/assets/images/accessories_studio_set_1794677097601.jpg'],
+    image_urls: [storeImages.accessories],
   });
 
   const visible = useMemo(() => {
@@ -63,7 +64,7 @@ export function AdminAccessoriesTab({ accessories, categories, onRefresh }: Admi
       specsText: 'Compatibility: Universal',
       is_published: true,
       is_archived: false,
-      image_urls: ['/src/assets/images/accessories_studio_set_1794677097601.jpg'],
+      image_urls: [storeImages.accessories],
     });
     setModalOpen(true);
   };

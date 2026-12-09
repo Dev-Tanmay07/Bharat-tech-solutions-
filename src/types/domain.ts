@@ -181,6 +181,16 @@ export interface BannerItem {
   sort_order: number;
 }
 
+export interface PublicCatalogBundle {
+  laptops: LaptopProduct[];
+  accessories: AccessoryProduct[];
+  brands: Brand[];
+  categories: Category[];
+  settings: SiteSettings;
+  reviews: ReviewItem[];
+  banners: BannerItem[];
+}
+
 export interface DayHours {
   open: string; // "11:00" 24h
   close: string; // "19:00" 24h

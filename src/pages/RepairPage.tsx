@@ -6,6 +6,7 @@ import { useStore } from '../context/StoreContext';
 import { REPAIR_SERVICES } from '../utils/constants';
 import { validateRepairForm } from '../utils/catalog';
 import { buildRepairWhatsAppUrl } from '../utils/whatsapp';
+import { storeImages } from '../utils/assets';
 import type { RepairRequest } from '../types/domain';
 
 export function RepairPage() {
@@ -108,7 +109,7 @@ export function RepairPage() {
           <div className="lg:col-span-5 space-y-6">
             <div className="overflow-hidden rounded-2xl border border-[#E5E5E5] bg-white">
               <img
-                src="/src/assets/images/repair_precision_lab_1794677098474.jpg"
+                src={storeImages.repair}
                 alt="Bharat Tech Solutions laptop diagnostic bench"
                 referrerPolicy="no-referrer"
                 className="aspect-[16/9] w-full object-cover"

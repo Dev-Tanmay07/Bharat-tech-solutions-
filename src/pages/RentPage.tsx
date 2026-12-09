@@ -4,6 +4,7 @@ import { Link } from '../lib/router';
 import { applyPageSeo } from '../lib/seo';
 import { useStore } from '../context/StoreContext';
 import { buildGeneralWhatsAppUrl } from '../utils/whatsapp';
+import { storeImages } from '../utils/assets';
 
 export function RentPage() {
   const { settings } = useStore();
@@ -67,7 +68,7 @@ export function RentPage() {
             <div className="lg:col-span-6">
               <div className="overflow-hidden rounded-2xl border border-[#E5E5E5] bg-[#F5F4F0]">
                 <img
-                  src="/src/assets/images/rental_workspace_hero_1794677097574.jpg"
+                  src={storeImages.rental}
                   alt="Laptop rental coming soon"
                   referrerPolicy="no-referrer"
                   className="aspect-[16/9] w-full object-cover"

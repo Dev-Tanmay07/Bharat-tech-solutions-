@@ -23,12 +23,10 @@ A modern, production-ready full-stack website for **Bharat Tech Solutions**, a r
 
 ## 2. Tech Stack
 
-- **Framework**: Next.js 14.2.35 (App Router), React 18, Plain JavaScript (no TypeScript)
-- **Styling**: Modern Plain CSS (`app/globals.css`, no Tailwind or CSS-in-JS dependencies)
-- **Database**: PostgreSQL on Supabase (queried via standard `pg` Pool with parameterized SQL)
-- **Object Storage**: Supabase Storage public bucket (`laptop-photos`) via server-side REST API + local fallback for offline development
-- **Security & Auth**: Edge-safe `jose` (JWT HS256) inside an `HttpOnly` cookie + `bcryptjs` (12 rounds)
-- **3D Graphics**: `three` (r170)
+- **Frontend**: React 19, TypeScript, Vite, Tailwind CSS
+- **Backend**: Express API served by `server.ts`
+- **Catalog storage**: Local JSON for development, with optional Supabase database and object storage sync
+- **Images**: Vite-bundled catalog images and optional Supabase Storage uploads
 
 ---
 
@@ -174,25 +172,17 @@ Navigate to [http://localhost:3000/admin](http://localhost:3000/admin) to log in
 
 ---
 
-## 6. Vercel Deployment Guide
+## 6. Netlify and Production Hosting
 
-1. **Push to GitHub**: Push your codebase to your GitHub repository.
-2. **Import into Vercel**:
-   - Log in to [Vercel](https://vercel.com).
-   - Click **"Add New"** -> **"Project"** and import the repository.
-   - Vercel automatically selects **Next.js** framework preset.
-3. **Configure Environment Variables in Vercel**:
-   In the Vercel project configuration, add the following **5 production environment variables**:
-   - `DATABASE_URL`: Your Supabase PostgreSQL connection pooler string.
-   - `DATABASE_SSL`: Set to `true`.
-   - `SESSION_SECRET`: A random string of at least 32 characters (e.g. generated via `openssl rand -base64 32`).
-   - `SUPABASE_URL`: Your Supabase project URL.
-   - `SUPABASE_SERVICE_KEY`: Your Supabase `service_role` secret key.
-   - `SUPABASE_BUCKET`: `laptop-photos`.
+### Static preview on Netlify
 
-   > **Security Note**: Do **NOT** set `OWNER_EMAIL` or `OWNER_PASSWORD` in Vercel. Those credentials are used exclusively by the local setup script (`npm run setup`) and are never exposed to production.
-4. **Deploy**:
-   Click **Deploy**. Once built, your site will be live on your custom domain or `*.vercel.app` with dynamic edge caching and instant WhatsApp customer routing.
+Set the build command to `npm run build` and the publish directory to `dist`. The `public/_redirects` file keeps client-side routes working when opened directly. The static build includes a public-only sample catalog and bundles its images, so the catalogue remains visible without a server.
+
+Netlify static hosting does not run this project's Express API. The admin panel and repair/contact/rental submissions therefore need a running backend; they will not save data on a static-only deployment.
+
+### Full website with working API
+
+Deploy the Node.js app on a host that runs persistent Express servers. Configure the required environment variables from `.env.example`, build with `npm run build`, and start the app with `npm run start`. The Express server serves the built frontend and API from the same origin. Configure Supabase for persistent catalog data and uploaded images; without it, the local JSON file is only suitable for development and may not persist on serverless hosts.
 
 ---
 

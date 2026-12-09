@@ -1,4 +1,4 @@
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type {
   AccessoryProduct,
   BannerItem,
@@ -8,6 +8,7 @@ import type {
   ReviewItem,
   SiteSettings,
 } from '../types/domain';
+import { staticCatalog } from '../data/staticCatalog';
 import { getLiveBusinessStatus, type LiveBusinessStatus } from '../utils/businessHours';
 import { DEFAULT_BUSINESS_HOURS, OFFICIAL_ADDRESS, OFFICIAL_DIRECTIONS_URL, OFFICIAL_PHONE_DISPLAY, OFFICIAL_WHATSAPP_NUMBER } from '../utils/constants';
 
@@ -79,6 +80,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [banners, setBanners] = useState<BannerItem[]>([]);
   const [now, setNow] = useState<Date>(() => new Date());
   const [toasts, setToasts] = useState<ToastItem[]>([]);
+  const apiAvailableRef = useRef(false);
 
   const addToast = useCallback((message: string, type: ToastItem['type'] = 'info') => {
     const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
@@ -95,8 +97,22 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const refreshCatalog = useCallback(async () => {
     try {
       const res = await fetch('/api/public/bootstrap', { cache: 'no-store' });
+      const contentType = res.headers.get('content-type') || '';
+      if (res.status === 404 || (res.ok && !contentType.includes('application/json'))) {
+        apiAvailableRef.current = false;
+        setLaptops(staticCatalog.laptops);
+        setAccessories(staticCatalog.accessories);
+        setBrands(staticCatalog.brands);
+        setCategories(staticCatalog.categories);
+        setSettings(staticCatalog.settings);
+        setReviews(staticCatalog.reviews);
+        setBanners(staticCatalog.banners);
+        setError(null);
+        return;
+      }
       if (!res.ok) throw new Error('Unable to load store catalog.');
       const data = await res.json();
+      apiAvailableRef.current = true;
       setLaptops(data.laptops || []);
       setAccessories(data.accessories || []);
       setBrands(data.brands || []);
@@ -113,21 +129,25 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    refreshCatalog();
-
-    // Real-time SSE sync with admin changes
     let es: EventSource | null = null;
-    try {
-      es = new EventSource('/api/events');
-      es.addEventListener('catalog-updated', () => {
-        refreshCatalog();
-      });
-      es.addEventListener('settings-updated', () => {
-        refreshCatalog();
-      });
-    } catch {
-      // Ignore if SSE unavailable
-    }
+    let cancelled = false;
+
+    refreshCatalog().then(() => {
+      if (cancelled || !apiAvailableRef.current) return;
+
+      // Real-time SSE sync is only available when the API server is running.
+      try {
+        es = new EventSource('/api/events');
+        es.addEventListener('catalog-updated', () => {
+          refreshCatalog();
+        });
+        es.addEventListener('settings-updated', () => {
+          refreshCatalog();
+        });
+      } catch {
+        // Ignore if SSE unavailable
+      }
+    });
 
     // Automatic live Asia/Kolkata status refresh every 15s without page reload
     const timer = window.setInterval(() => {
@@ -135,6 +155,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     }, 15000);
 
     return () => {
+      cancelled = true;
       window.clearInterval(timer);
       es?.close();
     };

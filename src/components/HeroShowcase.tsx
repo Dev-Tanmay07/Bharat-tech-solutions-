@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Link } from '../lib/router';
 import { useStore } from '../context/StoreContext';
 import { formatINR } from '../utils/catalog';
+import { storeImages } from '../utils/assets';
 
 interface SpotlightSlide {
   id: string;
@@ -31,7 +32,7 @@ export function HeroShowcase() {
         ? `${featured[0].processor} · ${featured[0].ram} · ${featured[0].storage}`
         : 'Intel Core i5 11th Gen · 16 GB RAM · 512 GB NVMe SSD',
       priceLabel: featured[0] ? formatINR(featured[0].selling_price) : '₹26,500',
-      image: '/src/assets/images/hero_flagship_showcase_1794678809883.jpg',
+      image: storeImages.hero,
       alt: 'Anodized space-grey business laptop on dark architectural plinth at Bharat Tech Solutions',
       to: featured[0] ? `/laptops/${featured[0].slug}` : '/laptops',
     },
@@ -43,7 +44,7 @@ export function HeroShowcase() {
             title: featured[1].name,
             specs: `${featured[1].processor} · ${featured[1].ram} · ${featured[1].storage}`,
             priceLabel: formatINR(featured[1].selling_price),
-            image: featured[1].images[0]?.url || '/src/assets/images/laptop_workstation_dark_1794677096388.jpg',
+            image: featured[1].images[0]?.url || storeImages.workstation,
             alt: featured[1].name,
             to: `/laptops/${featured[1].slug}`,
           },
@@ -57,7 +58,7 @@ export function HeroShowcase() {
             title: featured[2].name,
             specs: `${featured[2].processor} · ${featured[2].ram} · ${featured[2].storage}`,
             priceLabel: formatINR(featured[2].selling_price),
-            image: featured[2].images[0]?.url || '/src/assets/images/laptop_ultrabook_silver_1794677097010.jpg',
+            image: featured[2].images[0]?.url || storeImages.ultrabook,
             alt: featured[2].name,
             to: `/laptops/${featured[2].slug}`,
           },
