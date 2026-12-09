@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Tech Solutions",
+  "description": "Quality-tested refurbished laptops, precision laptop accessories, and reliable laptop repair services in East Vinod Nagar, New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

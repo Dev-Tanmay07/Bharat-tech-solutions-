@@ -1,0 +1,1187 @@
+{
+  "site_settings": {
+    "id": "default-settings",
+    "faqs": [
+      {
+        "answer": "Every laptop goes through a 24-point physical and diagnostic checklist covering CPU stress temperatures, RAM stability, NVMe SSD SMART health, battery wear percentage, display dead-pixel inspection, keyboard/trackpad response, webcam, speakers, and every USB/HDMI/charging port.",
+        "question": "How does Bharat Tech Solutions test refurbished laptops before sale?"
+      },
+      {
+        "answer": "Yes. You can message us on WhatsApp (+91 99996 29747) to confirm live stock and visit our East Vinod Nagar, New Delhi store between 11:00 AM and 7:00 PM (Monday to Saturday) to test the exact unit yourself.",
+        "question": "Can I inspect a laptop in person before confirming on WhatsApp?"
+      },
+      {
+        "answer": "No. We believe refurbished hardware and repair diagnostics deserve direct verification. All enquiries happen personally via WhatsApp or phone so you receive accurate unit photos, serial details, and honest availability before deciding.",
+        "question": "Do you sell online or offer home checkout on the website?"
+      },
+      {
+        "answer": "Our store warranty (3 or 6 months as listed on each product) covers internal hardware defects including motherboard, processor, RAM, SSD, and display controller failures under normal use. Physical impact, liquid damage, and unauthorized tampering are excluded.",
+        "question": "What does the store warranty cover?"
+      },
+      {
+        "answer": "RAM upgrades, SSD upgrades, battery replacements, and standard screen replacements are often completed the same day when parts are in stock. Motherboard and hinge diagnostics typically take 24 to 72 hours after estimate approval.",
+        "question": "How long do laptop repairs and SSD/RAM upgrades take?"
+      }
+    ],
+    "phone": "+91 99996 29747",
+    "address": "Ground Floor, B-1East, Block B, East Vinod Nagar, New Delhi, Delhi, 110091, India.",
+    "policies": {
+      "privacy_policy": "Bharat Tech Solutions respects your privacy. Information submitted through our Repair Enquiry, Rental Interest, or Contact forms (including your name, phone number, email address, laptop model, and optional photos) is used solely to respond to your enquiry, prepare diagnostic estimates, and coordinate service at our East Vinod Nagar, New Delhi store. We never sell or rent customer contact information to third parties. For data removal or record updates, contact us at +91 99996 29747.",
+      "shipping_policy": "Bharat Tech Solutions primarily serves customers through direct store pickup and in-person inspection at Ground Floor, B-1East, Block B, East Vinod Nagar, New Delhi, Delhi, 110091. Local Delhi NCR courier or technician-assisted delivery may be arranged directly via WhatsApp (+91 99996 29747) depending on device value and location.",
+      "warranty_policy": "Each refurbished laptop sold by Bharat Tech Solutions carries the specific store warranty duration stated on its product page and invoice (typically 3 Months or 6 Months). Warranty covers functional hardware failures of internal components under standard operating conditions. Battery endurance is tested prior to sale and normal consumable wear, accidental breakage, liquid spills, power surge damage, or third-party repair tampering are not covered.",
+      "terms_and_conditions": "All product specifications, pricing in Indian Rupees (INR), and stock statuses displayed on Bharat Tech Solutions are maintained by our store team and subject to live stock confirmation via WhatsApp or in-person visit. Refurbished devices are pre-owned enterprise or consumer hardware inspected and graded as Like New, Excellent, Good, or Fair. Repair estimates are shared after physical diagnostic inspection and work proceeds only upon customer approval.",
+      "return_and_refund_policy": "Customers are encouraged to thoroughly test their refurbished laptop or accessory at our East Vinod Nagar store or review all diagnostic checks prior to handover. If a covered hardware issue arises within 7 days of purchase that cannot be resolved via store repair, we offer a replacement of equal value or a fair resolution in accordance with your purchase invoice terms. Customized upgrades and completed repair labor are non-refundable."
+    },
+    "updated_at": "2026-11-14T19:21:15.571Z",
+    "social_links": {
+      "youtube": "https://youtube.com",
+      "facebook": "https://facebook.com",
+      "linkedin": "https://linkedin.com",
+      "instagram": "https://instagram.com"
+    },
+    "business_name": "Bharat Tech Solutions",
+    "hero_headline": "Premium Technology. Smarter Choices.",
+    "business_hours": {
+      "Friday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      },
+      "Monday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      },
+      "Sunday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "CLOSED",
+        "closed": true
+      },
+      "Tuesday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      },
+      "Saturday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      },
+      "Thursday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      },
+      "Wednesday": {
+        "open": "11:00",
+        "close": "19:00",
+        "label": "11:00 AM – 7:00 PM",
+        "closed": false
+      }
+    },
+    "directions_url": "https://www.google.com/maps/search/?api=1&query=Ground%20Floor%2C%20B-1East%2C%20Block%20B%2C%20East%20Vinod%20Nagar%2C%20New%20Delhi%2C%20Delhi%2C%20110091",
+    "footer_tagline": "Quality-tested refurbished laptops, genuine accessories, and transparent component-level repair services in East Vinod Nagar, New Delhi.",
+    "rental_headline": "Need a Laptop Without Buying One?",
+    "whatsapp_number": "+919999629747",
+    "hero_subheadline": "Discover quality-tested refurbished laptops, essential accessories, and reliable laptop repair services at Bharat Tech Solutions.",
+    "maps_embed_query": "Ground Floor, B-1East, Block B, East Vinod Nagar, New Delhi, Delhi 110091",
+    "warranty_summary": "Every refurbished laptop includes a documented 3 to 6-month hardware store warranty covering motherboard, RAM, SSD, and functional components.",
+    "rental_subheading": "Flexible laptop rental solutions are coming soon to Bharat Tech Solutions.",
+    "rental_coming_soon_enabled": true
+  },
+  "profiles": [
+    {
+      "id": "9249c6ce-e9b4-4bf5-b907-8fa9e7371488",
+      "email": "admin@gmail.com",
+      "phone": "+91 99996 29747",
+      "full_name": "Store Administrator",
+      "created_at": "2026-11-14T19:21:15.571Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "mfa_enabled": false,
+      "password_hash": "72ba15f501022ca198e212399316ccdb252abdc7935fae78c707d36ad7d08520130dde0540954641a91a181319026048880cd37c21b939fed6e151ff5e596164",
+      "password_salt": "b30ce2dca6e4d6aa034a412bb5465f94",
+      "recovery_code": null,
+      "pending_mfa_code": null,
+      "recovery_expires_at": null,
+      "pending_mfa_expires_at": null
+    }
+  ],
+  "user_roles": [
+    {
+      "id": "3e9ed9cb-cfb2-4414-89c8-f9d9f6b1b105",
+      "role": "admin",
+      "user_id": "9249c6ce-e9b4-4bf5-b907-8fa9e7371488",
+      "created_at": "2026-11-14T19:21:15.571Z"
+    }
+  ],
+  "brands": [
+    {
+      "id": "brand-dell",
+      "name": "Dell",
+      "slug": "dell",
+      "is_active": true,
+      "sort_order": 1,
+      "description": "Enterprise Latitude, Precision, and XPS systems."
+    },
+    {
+      "id": "brand-lenovo",
+      "name": "Lenovo",
+      "slug": "lenovo",
+      "is_active": true,
+      "sort_order": 2,
+      "description": "ThinkPad X, T, and IdeaPad workstations."
+    },
+    {
+      "id": "brand-hp",
+      "name": "HP",
+      "slug": "hp",
+      "is_active": true,
+      "sort_order": 3,
+      "description": "EliteBook, ProBook, and ZBook series."
+    },
+    {
+      "id": "brand-apple",
+      "name": "Apple",
+      "slug": "apple",
+      "is_active": true,
+      "sort_order": 4,
+      "description": "Quality-checked MacBook Air and MacBook Pro laptops."
+    },
+    {
+      "id": "brand-asus",
+      "name": "ASUS",
+      "slug": "asus",
+      "is_active": true,
+      "sort_order": 5,
+      "description": "ZenBook, ExpertBook, and ROG performance laptops."
+    },
+    {
+      "id": "brand-acer",
+      "name": "Acer",
+      "slug": "acer",
+      "is_active": true,
+      "sort_order": 6,
+      "description": "Swift, Aspire, and Nitro everyday systems."
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-business",
+      "name": "Business Laptops",
+      "slug": "business-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 1,
+      "description": "Enterprise-grade durability, TPM security, and matte FHD panels."
+    },
+    {
+      "id": "cat-student",
+      "name": "Student Laptops",
+      "slug": "student-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 2,
+      "description": "Lightweight, long-battery laptops built for study and coding."
+    },
+    {
+      "id": "cat-office",
+      "name": "Office Laptops",
+      "slug": "office-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 3,
+      "description": "Fast SSD-equipped systems for spreadsheets, accounts, and multitasking."
+    },
+    {
+      "id": "cat-gaming",
+      "name": "Gaming Laptops",
+      "slug": "gaming-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 4,
+      "description": "Dedicated GPU laptops tuned for high-refresh gaming and rendering."
+    },
+    {
+      "id": "cat-professional",
+      "name": "Professional Laptops",
+      "slug": "professional-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 5,
+      "description": "Mobile workstations and creator systems for CAD, editing, and AI."
+    },
+    {
+      "id": "cat-budget",
+      "name": "Budget Laptops",
+      "slug": "budget-laptops",
+      "type": "laptop",
+      "is_active": true,
+      "sort_order": 6,
+      "description": "Value-tested everyday laptops under ₹25,000."
+    },
+    {
+      "id": "acc-chargers",
+      "name": "Laptop Chargers",
+      "slug": "laptop-chargers",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 1,
+      "description": "Original and GaN USB-C / pin adapters."
+    },
+    {
+      "id": "acc-batteries",
+      "name": "Laptop Batteries",
+      "slug": "laptop-batteries",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 2,
+      "description": "Tested OEM replacement batteries."
+    },
+    {
+      "id": "acc-wireless-mouse",
+      "name": "Wireless Mouse",
+      "slug": "wireless-mouse",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 3,
+      "description": "Ergonomic Bluetooth and 2.4GHz mice."
+    },
+    {
+      "id": "acc-wired-mouse",
+      "name": "Wired Mouse",
+      "slug": "wired-mouse",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 4,
+      "description": "Precision optical USB mice."
+    },
+    {
+      "id": "acc-keyboards",
+      "name": "Keyboards",
+      "slug": "keyboards",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 5,
+      "description": "Wireless, mechanical, and replacement keyboards."
+    },
+    {
+      "id": "acc-bags",
+      "name": "Laptop Bags",
+      "slug": "laptop-bags",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 6,
+      "description": "Padded commuter backpacks and briefcases."
+    },
+    {
+      "id": "acc-sleeves",
+      "name": "Laptop Sleeves",
+      "slug": "laptop-sleeves",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 7,
+      "description": "Slim protective sleeves for 13\" to 16\" laptops."
+    },
+    {
+      "id": "acc-cooling",
+      "name": "Cooling Pads",
+      "slug": "cooling-pads",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 8,
+      "description": "Quiet dual-fan laptop cooling bases."
+    },
+    {
+      "id": "acc-ssds",
+      "name": "SSDs",
+      "slug": "ssds",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 9,
+      "description": "NVMe PCIe and SATA solid-state drives."
+    },
+    {
+      "id": "acc-ram",
+      "name": "RAM",
+      "slug": "ram",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 10,
+      "description": "DDR4 and DDR5 SODIMM laptop memory modules."
+    },
+    {
+      "id": "acc-hubs",
+      "name": "USB Hubs",
+      "slug": "usb-hubs",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 11,
+      "description": "Multi-port USB-C hubs with HDMI, Ethernet, and PD."
+    },
+    {
+      "id": "acc-adapters",
+      "name": "Adapters",
+      "slug": "adapters",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 12,
+      "description": "DisplayPort, VGA, LAN, and USB-C adapters."
+    },
+    {
+      "id": "acc-hdmi",
+      "name": "HDMI Cables",
+      "slug": "hdmi-cables",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 13,
+      "description": "High-speed 4K braided HDMI cables."
+    },
+    {
+      "id": "acc-stands",
+      "name": "Laptop Stands",
+      "slug": "laptop-stands",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 14,
+      "description": "Machined aluminum ergonomic desk risers."
+    },
+    {
+      "id": "acc-headphones",
+      "name": "Headphones",
+      "slug": "headphones",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 15,
+      "description": "Clear-mic headsets for meetings and study."
+    },
+    {
+      "id": "acc-other",
+      "name": "Other Accessories",
+      "slug": "other-accessories",
+      "type": "accessory",
+      "is_active": true,
+      "sort_order": 16,
+      "description": "Cleaning kits, thermal paste, and webcams."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-lat-5420",
+      "ram": "16 GB DDR4",
+      "sku": "BTS-LAP-001",
+      "name": "Dell Latitude 5420 Enterprise",
+      "slug": "dell-latitude-5420",
+      "model": "Latitude 5420",
+      "storage": "512 GB NVMe SSD",
+      "brand_id": "brand-dell",
+      "graphics": "Intel Iris Xe Graphics",
+      "warranty": "6 Months Store Warranty",
+      "condition": "Excellent",
+      "is_latest": false,
+      "processor": "Intel Core i5-1145G7 (11th Gen)",
+      "created_at": "2026-10-12T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:22:31.002Z",
+      "category_id": "cat-business",
+      "is_archived": true,
+      "is_featured": true,
+      "battery_info": "4-Cell 63Wh · Verified 85%+ Health (Up to 6 hrs)",
+      "display_size": "14.0\"",
+      "is_published": true,
+      "selling_price": 28500,
+      "original_price": 89500,
+      "is_best_selling": true,
+      "full_description": "The Dell Latitude 5420 combines 11th Gen Intel Core i5 responsiveness with a durable bio-based enterprise chassis. Every unit at Bharat Tech Solutions undergoes a 24-point hardware inspection, thermal repasting, and full SSD SMART diagnostic check before listing.",
+      "operating_system": "Windows 11 Pro (Licensed)",
+      "screen_resolution": "1920 × 1080 Full HD IPS Anti-Glare",
+      "short_description": "Lightweight carbon-reinforced enterprise laptop with dual Thunderbolt 4 ports and crisp anti-glare display.",
+      "included_accessories": "Original Dell 65W USB-C Power Adapter"
+    },
+    {
+      "id": "prod-tp-x1c9",
+      "ram": "16 GB LPDDR4x",
+      "sku": "BTS-LAP-002",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 9",
+      "slug": "lenovo-thinkpad-x1-carbon-gen-9",
+      "model": "ThinkPad X1 Carbon Gen 9",
+      "storage": "512 GB PCIe Gen4 NVMe SSD",
+      "brand_id": "brand-lenovo",
+      "graphics": "Intel Iris Xe Graphics",
+      "warranty": "6 Months Store Warranty",
+      "condition": "Like New",
+      "is_latest": true,
+      "processor": "Intel Core i7-1185G7 (11th Gen)",
+      "created_at": "2026-11-05T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:22:31.712Z",
+      "category_id": "cat-professional",
+      "is_archived": true,
+      "is_featured": true,
+      "battery_info": "57Wh Li-Ion · Verified 88%+ Health (Up to 7.5 hrs)",
+      "display_size": "14.0\"",
+      "is_published": true,
+      "selling_price": 45500,
+      "original_price": 152000,
+      "is_best_selling": true,
+      "full_description": "Engineered for executives, developers, and consultants on the move, the ThinkPad X1 Carbon Gen 9 delivers a 16:10 anti-glare workspace, quad-array studio microphones, and silent dual-fan cooling.",
+      "operating_system": "Windows 11 Pro (Licensed)",
+      "screen_resolution": "1920 × 1200 WUXGA 16:10 IPS (400 nits)",
+      "short_description": "1.13 kg ultralight carbon-weave flagship with 16:10 bright display and legendary ThinkPad backlit keyboard.",
+      "included_accessories": "Original Lenovo 65W USB-C Charger"
+    },
+    {
+      "id": "prod-hp-840g8",
+      "ram": "16 GB DDR4",
+      "sku": "BTS-LAP-003",
+      "name": "HP EliteBook 840 G8",
+      "slug": "hp-elitebook-840-g8",
+      "model": "EliteBook 840 G8",
+      "storage": "512 GB NVMe SSD",
+      "brand_id": "brand-hp",
+      "graphics": "Intel Iris Xe Graphics",
+      "warranty": "6 Months Store Warranty",
+      "condition": "Excellent",
+      "is_latest": false,
+      "processor": "Intel Core i5-1135G7 (11th Gen)",
+      "created_at": "2026-10-20T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:22:32.340Z",
+      "category_id": "cat-office",
+      "is_archived": true,
+      "is_featured": true,
+      "battery_info": "53Wh · Verified 85%+ Health (Up to 6 hrs)",
+      "display_size": "14.0\"",
+      "is_published": true,
+      "selling_price": 29800,
+      "original_price": 94000,
+      "is_best_selling": true,
+      "full_description": "Built from precision-milled aluminum, the HP EliteBook 840 G8 is ideal for office productivity, corporate workflows, and hybrid meetings with clear dual-speaker acoustics and spill-resistant backlit keys.",
+      "operating_system": "Windows 11 Pro (Licensed)",
+      "screen_resolution": "1920 × 1080 Full HD IPS",
+      "short_description": "CNC anodized aluminum business chassis with Bang & Olufsen audio and whisper-quiet thermals.",
+      "included_accessories": "Original HP 65W Smart Adapter"
+    },
+    {
+      "id": "prod-mac-m1",
+      "ram": "8 GB Unified Memory",
+      "sku": "BTS-LAP-004",
+      "name": "Apple MacBook Air M1 (13.3-inch)",
+      "slug": "apple-macbook-air-m1-256",
+      "model": "MacBook Air A2337 (M1)",
+      "storage": "256 GB Apple NVMe SSD",
+      "brand_id": "brand-apple",
+      "graphics": "Apple 7-Core Integrated GPU",
+      "warranty": "6 Months Store Warranty",
+      "condition": "Like New",
+      "is_latest": true,
+      "processor": "Apple M1 8-Core Chip",
+      "created_at": "2026-11-08T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:22:33.061Z",
+      "category_id": "cat-student",
+      "is_archived": true,
+      "is_featured": true,
+      "battery_info": "49.9Wh · Verified 90%+ Battery Health (Up to 11 hrs)",
+      "display_size": "13.3\"",
+      "is_published": true,
+      "selling_price": 46500,
+      "original_price": 92900,
+      "is_best_selling": false,
+      "full_description": "Tested thoroughly for True Tone, Touch ID, battery cycle count, and display uniformity. Ideal for university students, designers, and writers seeking silent efficiency.",
+      "operating_system": "macOS Sequoia",
+      "screen_resolution": "2560 × 1600 Retina IPS True Tone",
+      "short_description": "Silent fanless Apple Silicon performance with Retina P3 display and all-day battery endurance.",
+      "included_accessories": "Original Apple 30W USB-C Charger & Cable"
+    },
+    {
+      "id": "prod-dell-prec-5550",
+      "ram": "32 GB DDR4",
+      "sku": "BTS-LAP-005",
+      "name": "Dell Precision 5550 Mobile Workstation",
+      "slug": "dell-precision-5550-workstation",
+      "model": "Precision 5550",
+      "storage": "1 TB NVMe SSD",
+      "brand_id": "brand-dell",
+      "graphics": "NVIDIA Quadro T2000 (4 GB GDDR6)",
+      "warranty": "6 Months Store Warranty",
+      "condition": "Excellent",
+      "is_latest": true,
+      "processor": "Intel Core i7-10850H (6-Core)",
+      "created_at": "2026-11-10T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:22:33.933Z",
+      "category_id": "cat-professional",
+      "is_archived": true,
+      "is_featured": false,
+      "battery_info": "86Wh 6-Cell · Verified 86%+ Health",
+      "display_size": "15.6\"",
+      "is_published": true,
+      "selling_price": 58900,
+      "original_price": 195000,
+      "is_best_selling": false,
+      "full_description": "Tailored for AutoCAD, Premiere Pro, architectural visualization, and 3D workflows. Fresh thermal compound applied and stress-tested under sustained GPU load.",
+      "operating_system": "Windows 11 Pro for Workstations",
+      "screen_resolution": "1920 × 1200 InfinityEdge FHD+ (500 nits)",
+      "short_description": "CNC aluminum creator workstation with Quadro T2000 graphics and borderless 16:10 display.",
+      "included_accessories": "Original Dell 130W USB-C Power Adapter"
+    },
+    {
+      "id": "prod-asus-tuf-f15",
+      "ram": "16 GB DDR4",
+      "sku": "BTS-LAP-006",
+      "name": "ASUS TUF Gaming F15 RTX 3050",
+      "slug": "asus-tuf-gaming-f15-rtx3050",
+      "model": "FX506HC",
+      "storage": "512 GB NVMe SSD",
+      "brand_id": "brand-asus",
+      "graphics": "NVIDIA GeForce RTX 3050 (4 GB GDDR6)",
+      "warranty": "3 Months Store Warranty",
+      "condition": "Good",
+      "is_latest": false,
+      "processor": "Intel Core i5-11400H (6-Core)",
+      "created_at": "2026-10-25T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "cat-gaming",
+      "is_archived": false,
+      "is_featured": false,
+      "battery_info": "48Wh · Verified 84%+ Health",
+      "display_size": "15.6\"",
+      "is_published": true,
+      "selling_price": 41900,
+      "original_price": 78990,
+      "is_best_selling": true,
+      "full_description": "Serviced with fresh cooling fan cleaning and high-conductivity thermal paste for consistent 1080p gaming and video rendering.",
+      "operating_system": "Windows 11 Home (Licensed)",
+      "screen_resolution": "1920 × 1080 144Hz Adaptive-Sync IPS",
+      "short_description": "144Hz high-refresh display paired with RTX 3050 graphics and dual-fan dust-cleaned cooling.",
+      "included_accessories": "Original ASUS 180W Power Adapter"
+    },
+    {
+      "id": "prod-tp-t490",
+      "ram": "16 GB DDR4",
+      "sku": "BTS-LAP-007",
+      "name": "Lenovo ThinkPad T490 Value Edition",
+      "slug": "lenovo-thinkpad-t490",
+      "model": "ThinkPad T490",
+      "storage": "256 GB NVMe SSD",
+      "brand_id": "brand-lenovo",
+      "graphics": "Intel UHD Graphics 620",
+      "warranty": "3 Months Store Warranty",
+      "condition": "Good",
+      "is_latest": false,
+      "processor": "Intel Core i5-8365U (8th Gen)",
+      "created_at": "2026-10-15T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "cat-budget",
+      "is_archived": false,
+      "is_featured": false,
+      "battery_info": "50Wh · Verified 82%+ Health (Up to 5 hrs)",
+      "display_size": "14.0\"",
+      "is_published": true,
+      "selling_price": 21500,
+      "original_price": 74000,
+      "is_best_selling": true,
+      "full_description": "A proven enterprise workhorse inspected for keyboard travel, display clarity, and battery stability—offering remarkable reliability under ₹22,000.",
+      "operating_system": "Windows 11 Pro (Licensed)",
+      "screen_resolution": "1920 × 1080 Full HD IPS",
+      "short_description": "Dependable, budget-conscious ThinkPad ideal for Tally, office administration, and student coding.",
+      "included_accessories": "Original Lenovo 65W USB-C Charger"
+    },
+    {
+      "id": "prod-acer-swift3",
+      "ram": "8 GB LPDDR4x",
+      "sku": "BTS-LAP-008",
+      "name": "Acer Swift 3 Thin & Light",
+      "slug": "acer-swift-3-ryzen-5",
+      "model": "SF314-43",
+      "storage": "512 GB NVMe SSD",
+      "brand_id": "brand-acer",
+      "graphics": "AMD Radeon Graphics",
+      "warranty": "3 Months Store Warranty",
+      "condition": "Excellent",
+      "is_latest": true,
+      "processor": "AMD Ryzen 5 5500U (6-Core)",
+      "created_at": "2026-11-11T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "cat-student",
+      "is_archived": false,
+      "is_featured": false,
+      "battery_info": "48Wh · Verified 85%+ Health (Up to 6.5 hrs)",
+      "display_size": "14.0\"",
+      "is_published": true,
+      "selling_price": 24900,
+      "original_price": 62999,
+      "is_best_selling": false,
+      "full_description": "Clean silver aluminum chassis with fast NVMe boot times, backlit keyboard, and verified Wi-Fi 6 connectivity.",
+      "operating_system": "Windows 11 Home (Licensed)",
+      "screen_resolution": "1920 × 1080 Full HD IPS",
+      "short_description": "Slim 1.2 kg brushed-metal student ultrabook powered by 6-core Ryzen 5 efficiency.",
+      "included_accessories": "Original Acer 65W Power Adapter"
+    }
+  ],
+  "product_images": [
+    {
+      "id": "pimg-1a",
+      "url": "/src/assets/images/laptop_business_pro_1794677096297.jpg",
+      "alt_text": "Dell Latitude 5420 open studio front angle",
+      "is_primary": true,
+      "product_id": "prod-lat-5420",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-1b",
+      "url": "/src/assets/images/laptop_ultrabook_silver_1794677097010.jpg",
+      "alt_text": "Dell Latitude 5420 side chassis view",
+      "is_primary": false,
+      "product_id": "prod-lat-5420",
+      "sort_order": 2
+    },
+    {
+      "id": "pimg-2a",
+      "url": "/src/assets/images/laptop_workstation_dark_1794677096388.jpg",
+      "alt_text": "Lenovo ThinkPad X1 Carbon Gen 9 dark profile",
+      "is_primary": true,
+      "product_id": "prod-tp-x1c9",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-2b",
+      "url": "/src/assets/images/laptop_business_pro_1794677096297.jpg",
+      "alt_text": "Lenovo ThinkPad X1 Carbon Gen 9 keyboard deck",
+      "is_primary": false,
+      "product_id": "prod-tp-x1c9",
+      "sort_order": 2
+    },
+    {
+      "id": "pimg-3a",
+      "url": "/src/assets/images/laptop_ultrabook_silver_1794677097010.jpg",
+      "alt_text": "HP EliteBook 840 G8 silver aluminum studio shot",
+      "is_primary": true,
+      "product_id": "prod-hp-840g8",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-3b",
+      "url": "/src/assets/images/laptop_business_pro_1794677096297.jpg",
+      "alt_text": "HP EliteBook 840 G8 angled display",
+      "is_primary": false,
+      "product_id": "prod-hp-840g8",
+      "sort_order": 2
+    },
+    {
+      "id": "pimg-4a",
+      "url": "/src/assets/images/laptop_ultrabook_silver_1794677097010.jpg",
+      "alt_text": "Apple MacBook Air M1 silver studio view",
+      "is_primary": true,
+      "product_id": "prod-mac-m1",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-4b",
+      "url": "/src/assets/images/rental_workspace_hero_1794677097574.jpg",
+      "alt_text": "Apple MacBook Air M1 desk profile",
+      "is_primary": false,
+      "product_id": "prod-mac-m1",
+      "sort_order": 2
+    },
+    {
+      "id": "pimg-5a",
+      "url": "/src/assets/images/laptop_workstation_dark_1794677096388.jpg",
+      "alt_text": "Dell Precision 5550 workstation studio shot",
+      "is_primary": true,
+      "product_id": "prod-dell-prec-5550",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-6a",
+      "url": "/src/assets/images/laptop_workstation_dark_1794677096388.jpg",
+      "alt_text": "ASUS TUF Gaming F15 dark chassis",
+      "is_primary": true,
+      "product_id": "prod-asus-tuf-f15",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-7a",
+      "url": "/src/assets/images/laptop_business_pro_1794677096297.jpg",
+      "alt_text": "Lenovo ThinkPad T490 front open angle",
+      "is_primary": true,
+      "product_id": "prod-tp-t490",
+      "sort_order": 1
+    },
+    {
+      "id": "pimg-8a",
+      "url": "/src/assets/images/laptop_ultrabook_silver_1794677097010.jpg",
+      "alt_text": "Acer Swift 3 silver ultrabook studio shot",
+      "is_primary": true,
+      "product_id": "prod-acer-swift3",
+      "sort_order": 1
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc-gan-65",
+      "sku": "BTS-ACC-001",
+      "name": "65W USB-C PD GaN Fast Laptop Charger",
+      "slug": "65w-usbc-pd-gan-charger",
+      "brand": "Anker / Universal PD",
+      "created_at": "2026-10-10T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-chargers",
+      "description": "Compact Gallium Nitride power adapter delivering stable 65W fast charging for modern USB-C laptops with surge protection.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 1899,
+      "original_price": 3499,
+      "specifications": {
+        "Cable": "Included 1.8m Braided Type-C",
+        "Output": "65W USB-C Power Delivery 3.0",
+        "Safety": "Over-voltage & Thermal Protection",
+        "Compatibility": "Dell, Lenovo, HP, MacBook, ASUS"
+      }
+    },
+    {
+      "id": "acc-hub-7in1",
+      "sku": "BTS-ACC-002",
+      "name": "7-in-1 Aluminum USB-C Multiport Hub",
+      "slug": "7-in-1-aluminum-usbc-hub",
+      "brand": "Satechi / ProDock",
+      "created_at": "2026-10-14T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-hubs",
+      "description": "Precision-milled aluminum USB-C dock adding instant HDMI, high-speed USB-A ports, SD reader, and 100W pass-through charging.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 2250,
+      "original_price": 3999,
+      "specifications": {
+        "Ports": "2× USB 3.0, SD/TF Card, 100W PD Pass-through",
+        "Video": "4K @ 60Hz HDMI",
+        "Enclosure": "Space Grey Anodized Aluminum"
+      }
+    },
+    {
+      "id": "acc-mouse-mx",
+      "sku": "BTS-ACC-003",
+      "name": "Ergonomic Multi-Device Wireless Mouse",
+      "slug": "ergonomic-multi-device-wireless-mouse",
+      "brand": "Logitech",
+      "created_at": "2026-10-18T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-wireless-mouse",
+      "description": "Sculpted ergonomic wireless mouse with silent electromagnetic scroll wheel and seamless 3-device switching.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 2950,
+      "original_price": 4995,
+      "specifications": {
+        "Sensor": "4000 DPI Darkfield Tracking",
+        "Battery": "USB-C Rechargeable (Up to 70 Days)",
+        "Connectivity": "Bluetooth Low Energy + USB Receiver"
+      }
+    },
+    {
+      "id": "acc-ssd-1tb",
+      "sku": "BTS-ACC-004",
+      "name": "1 TB PCIe Gen4 NVMe M.2 Internal SSD",
+      "slug": "1tb-pcie-gen4-nvme-ssd",
+      "brand": "Crucial / WD",
+      "created_at": "2026-10-22T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-ssds",
+      "description": "High-endurance NVMe solid-state drive for instant Windows boot times and heavy project storage. Free installation available in-store.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 5490,
+      "original_price": 8900,
+      "specifications": {
+        "Capacity": "1 TB (M.2 2280)",
+        "Interface": "PCIe Gen4 x4 NVMe",
+        "ReadSpeed": "Up to 5000 MB/s",
+        "Installation": "Free fitment at East Vinod Nagar store"
+      }
+    },
+    {
+      "id": "acc-ram-16gb",
+      "sku": "BTS-ACC-005",
+      "name": "16 GB DDR4 3200MHz Laptop SODIMM RAM",
+      "slug": "16gb-ddr4-3200-sodimm-ram",
+      "brand": "Crucial / Samsung",
+      "created_at": "2026-10-25T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-ram",
+      "description": "Tested dual-rank DDR4 laptop memory module to eliminate multitasking bottlenecks across Chrome, Excel, and developer IDEs.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 2650,
+      "original_price": 4200,
+      "specifications": {
+        "Speed": "3200 MT/s DDR4",
+        "Capacity": "16 GB Single Stick",
+        "FormFactor": "260-Pin SODIMM Laptop Memory"
+      }
+    },
+    {
+      "id": "acc-stand-alu",
+      "sku": "BTS-ACC-006",
+      "name": "Foldable Anodized Aluminum Laptop Stand",
+      "slug": "foldable-aluminum-laptop-stand",
+      "brand": "Bharat Tech Essentials",
+      "created_at": "2026-10-28T10:00:00.000Z",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "category_id": "acc-stands",
+      "description": "Sturdy open-bridge ergonomic riser that improves posture and increases under-chassis airflow during sustained workloads.",
+      "is_archived": false,
+      "is_published": true,
+      "selling_price": 1150,
+      "original_price": 1999,
+      "specifications": {
+        "Angles": "6-Level Height Adjustment",
+        "Material": "CNC Brushed Aluminum Alloy",
+        "Compatibility": "11\" to 16\" Laptops"
+      }
+    }
+  ],
+  "accessory_images": [
+    {
+      "id": "aimg-1",
+      "url": "/src/assets/images/accessories_studio_set_1794677097601.jpg",
+      "alt_text": "65W USB-C PD GaN Fast Charger studio flat-lay",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-gan-65"
+    },
+    {
+      "id": "aimg-2",
+      "url": "/src/assets/images/accessories_studio_set_1794677097601.jpg",
+      "alt_text": "7-in-1 Aluminum USB-C Hub studio flat-lay",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-hub-7in1"
+    },
+    {
+      "id": "aimg-3",
+      "url": "/src/assets/images/accessories_studio_set_1794677097601.jpg",
+      "alt_text": "Ergonomic Multi-Device Wireless Mouse",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-mouse-mx"
+    },
+    {
+      "id": "aimg-4",
+      "url": "/src/assets/images/repair_precision_lab_1794677098474.jpg",
+      "alt_text": "1 TB NVMe M.2 SSD upgrade component",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-ssd-1tb"
+    },
+    {
+      "id": "aimg-5",
+      "url": "/src/assets/images/repair_precision_lab_1794677098474.jpg",
+      "alt_text": "16 GB DDR4 SODIMM laptop RAM upgrade",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-ram-16gb"
+    },
+    {
+      "id": "aimg-6",
+      "url": "/src/assets/images/rental_workspace_hero_1794677097574.jpg",
+      "alt_text": "Foldable Aluminum Laptop Stand desk setup",
+      "is_primary": true,
+      "sort_order": 1,
+      "accessory_id": "acc-stand-alu"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "inv-1",
+      "item_id": "prod-lat-5420",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:22:31.002Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 5,
+      "warehouse_note": "Shelf A1 - Tested"
+    },
+    {
+      "id": "inv-2",
+      "item_id": "prod-tp-x1c9",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:22:31.712Z",
+      "stock_status": "Low Stock",
+      "stock_quantity": 2,
+      "warehouse_note": "Shelf A2 - Clean units"
+    },
+    {
+      "id": "inv-3",
+      "item_id": "prod-hp-840g8",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:22:32.340Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 4,
+      "warehouse_note": "Shelf B1"
+    },
+    {
+      "id": "inv-4",
+      "item_id": "prod-mac-m1",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:22:33.061Z",
+      "stock_status": "Low Stock",
+      "stock_quantity": 2,
+      "warehouse_note": "Display Cabinet"
+    },
+    {
+      "id": "inv-5",
+      "item_id": "prod-dell-prec-5550",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:22:33.933Z",
+      "stock_status": "Low Stock",
+      "stock_quantity": 1,
+      "warehouse_note": "Workstation Rack"
+    },
+    {
+      "id": "inv-6",
+      "item_id": "prod-asus-tuf-f15",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 3,
+      "warehouse_note": "Shelf C1"
+    },
+    {
+      "id": "inv-7",
+      "item_id": "prod-tp-t490",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 6,
+      "warehouse_note": "Shelf B3"
+    },
+    {
+      "id": "inv-8",
+      "item_id": "prod-acer-swift3",
+      "item_type": "product",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 3,
+      "warehouse_note": "Shelf C2"
+    },
+    {
+      "id": "inv-a1",
+      "item_id": "acc-gan-65",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 12,
+      "warehouse_note": "Accessory Drawer 1"
+    },
+    {
+      "id": "inv-a2",
+      "item_id": "acc-hub-7in1",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 8,
+      "warehouse_note": "Accessory Drawer 2"
+    },
+    {
+      "id": "inv-a3",
+      "item_id": "acc-mouse-mx",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 6,
+      "warehouse_note": "Accessory Drawer 3"
+    },
+    {
+      "id": "inv-a4",
+      "item_id": "acc-ssd-1tb",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 9,
+      "warehouse_note": "Upgrade Vault"
+    },
+    {
+      "id": "inv-a5",
+      "item_id": "acc-ram-16gb",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 10,
+      "warehouse_note": "Upgrade Vault"
+    },
+    {
+      "id": "inv-a6",
+      "item_id": "acc-stand-alu",
+      "item_type": "accessory",
+      "updated_at": "2026-11-14T19:21:15.571Z",
+      "stock_status": "In Stock",
+      "stock_quantity": 7,
+      "warehouse_note": "Display Shelf"
+    }
+  ],
+  "repair_requests": [
+    {
+      "id": "rep-seed-1",
+      "status": "Inspection Pending",
+      "created_at": "2026-11-12T08:15:00.000Z",
+      "updated_at": "2026-11-12T08:15:00.000Z",
+      "is_archived": false,
+      "repair_type": "Laptop Screen Replacement",
+      "enquiry_code": "BTS-REP-2611-101",
+      "laptop_brand": "Dell",
+      "laptop_model": "Inspiron 5502",
+      "customer_name": "Siddharth Verma",
+      "mobile_number": "9811456721",
+      "estimated_cost": "₹4,800 – ₹5,500",
+      "internal_notes": "Customer planning to visit East Vinod Nagar store on Saturday afternoon.",
+      "problem_description": "Vertical display lines appeared after accidental lid pressure; external HDMI monitor works normally.",
+      "preferred_contact_method": "WhatsApp"
+    }
+  ],
+  "repair_request_images": [],
+  "rental_interest": [],
+  "contact_messages": [],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "rating": 5,
+      "created_at": "2026-10-05T10:00:00.000Z",
+      "role_or_org": "Software Consultant · Preet Vihar, New Delhi",
+      "is_published": true,
+      "customer_name": "Vikramaditya Nair",
+      "outcome_quote": "Inspected the exact unit in person at East Vinod Nagar, verified battery health on the spot, and have used it daily for 5 months with zero issues.",
+      "before_context": "Needed a fast, reliable ThinkPad X1 Carbon within ₹50,000 without risking unverified online listings."
+    },
+    {
+      "id": "rev-2",
+      "rating": 5,
+      "created_at": "2026-10-18T10:00:00.000Z",
+      "role_or_org": "Architecture Student · Mayur Vihar, Delhi",
+      "is_published": true,
+      "customer_name": "Ananya Deshmukh",
+      "outcome_quote": "Bharat Tech Solutions diagnosed the hinge and cooling fan within an hour, shared a transparent quote, and delivered it back running cool and fast.",
+      "before_context": "My old workstation was thermal-throttling and needed both a display hinge repair and NVMe SSD upgrade before jury week."
+    },
+    {
+      "id": "rev-3",
+      "rating": 5,
+      "created_at": "2026-11-01T10:00:00.000Z",
+      "role_or_org": "Operations Director · Noida Sector 18",
+      "is_published": true,
+      "customer_name": "Rajeshwar Kapoor",
+      "outcome_quote": "Picked up six Dell Latitude 5420 units in Excellent grade with matching chargers and clear store warranty documentation.",
+      "before_context": "Outfitting a 6-person accounting desk with uniform enterprise laptops under a strict capital budget."
+    }
+  ],
+  "banners": [
+    {
+      "id": "ban-1",
+      "title": "Precision-Tested Enterprise Hardware",
+      "cta_href": "/repair",
+      "subtitle": "Every refurbished laptop clears a 24-point hardware, thermal, and battery check before reaching our shelf.",
+      "cta_label": "Explore Repair & Inspection",
+      "image_url": "/src/assets/images/repair_precision_lab_1794677098474.jpg",
+      "is_active": true,
+      "placement": "homepage-craft",
+      "sort_order": 1
+    },
+    {
+      "id": "ban-2",
+      "title": "Flexible Laptop Rentals — Coming Soon",
+      "cta_href": "/rent",
+      "subtitle": "Short-term and monthly plans for students, founders, and project teams in Delhi NCR.",
+      "cta_label": "Register Rental Interest",
+      "image_url": "/src/assets/images/rental_workspace_hero_1794677097574.jpg",
+      "is_active": true,
+      "placement": "homepage-rental",
+      "sort_order": 2
+    }
+  ],
+  "activity_log": [
+    {
+      "id": "a69dcf3a-7e82-4576-a68b-093de5c6b892",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed in",
+      "created_at": "2026-11-18T06:42:40.565Z"
+    },
+    {
+      "id": "b5774a22-afa1-4497-b539-48866a4b79ee",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed in",
+      "created_at": "2026-11-15T12:57:34.337Z"
+    },
+    {
+      "id": "e85da435-78b8-4ca8-907c-e78797538516",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed out",
+      "created_at": "2026-11-15T12:57:11.939Z"
+    },
+    {
+      "id": "a2687d74-aba7-477e-8939-2ef92e9061fc",
+      "actor": "admin@gmail.com",
+      "action": "Deleted laptop aman",
+      "created_at": "2026-11-15T12:57:02.557Z"
+    },
+    {
+      "id": "b1a99e62-6ba8-4626-aa36-6eacc01bbb17",
+      "actor": "admin@gmail.com",
+      "action": "Added laptop aman (BTS-LAP-152)",
+      "created_at": "2026-11-15T12:56:33.297Z"
+    },
+    {
+      "id": "c7f06e06-2c76-48b1-a379-3d6adf10bdf2",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed in",
+      "created_at": "2026-11-15T08:37:28.521Z"
+    },
+    {
+      "id": "2f5df314-900d-4af3-8047-d41ff7b70c76",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed in",
+      "created_at": "2026-11-15T08:34:09.761Z"
+    },
+    {
+      "id": "62490110-e744-4bf4-9055-d9af31809733",
+      "actor": "admin@gmail.com",
+      "action": "Updated laptop Dell Precision 5550 Mobile Workstation (BTS-LAP-005)",
+      "created_at": "2026-11-14T19:22:33.934Z"
+    },
+    {
+      "id": "156fad3c-24a5-474b-9ceb-0c44eefba59a",
+      "actor": "admin@gmail.com",
+      "action": "Updated laptop Apple MacBook Air M1 (13.3-inch) (BTS-LAP-004)",
+      "created_at": "2026-11-14T19:22:33.061Z"
+    },
+    {
+      "id": "ecce9870-6c14-4a88-a471-cef5a295618a",
+      "actor": "admin@gmail.com",
+      "action": "Updated laptop HP EliteBook 840 G8 (BTS-LAP-003)",
+      "created_at": "2026-11-14T19:22:32.340Z"
+    },
+    {
+      "id": "d8f1cf50-c568-4033-878a-2615875c8028",
+      "actor": "admin@gmail.com",
+      "action": "Updated laptop Lenovo ThinkPad X1 Carbon Gen 9 (BTS-LAP-002)",
+      "created_at": "2026-11-14T19:22:31.712Z"
+    },
+    {
+      "id": "d5c6c3e3-2362-4330-9762-42a22a8458cb",
+      "actor": "admin@gmail.com",
+      "action": "Updated laptop Dell Latitude 5420 Enterprise (BTS-LAP-001)",
+      "created_at": "2026-11-14T19:22:31.003Z"
+    },
+    {
+      "id": "d0e6e26e-877c-4a0f-885d-0cd7ae306604",
+      "actor": "admin@gmail.com",
+      "action": "Administrator signed in",
+      "created_at": "2026-11-14T19:22:06.177Z"
+    },
+    {
+      "id": "82ebb0e6-c104-468d-8305-d5fb299d1c4d",
+      "actor": "System",
+      "action": "Initial catalog and store settings seeded",
+      "created_at": "2026-11-14T19:21:15.571Z"
+    }
+  ]
+}
